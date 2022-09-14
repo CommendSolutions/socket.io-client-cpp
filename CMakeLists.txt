@@ -20,8 +20,11 @@ set(BOOST_VER CACHE STRING "boost version" )
 
 set(Boost_USE_MULTITHREADED ON) 
 set(Boost_USE_STATIC_RUNTIME OFF) 
-find_package(Boost ${BOOST_VER} REQUIRED COMPONENTS system date_time random) 
 
+
+set(Boost_DIR "./../../Commend_Solutions/externals/boost/stage/lib/cmake/Boost-1.80.0/")
+
+find_package(Boost REQUIRED) 
 
 add_definitions(-D_WEBSOCKETPP_NOEXCEPT_)
 add_definitions(-D_WEBSOCKETPP_CPP11_CHRONO_)
